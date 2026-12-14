@@ -1,0 +1,336 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  margin:0;
+  background-color: #fdd5dd;
+}
+
+header {
+  margin: 0 0 0 0;
+  background-color: rgb(243, 134, 190);
+padding: 10px 20px;
+}
+
+header div {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.img-inicio{
+  display: block;
+  width: 100%;
+  height: 100vh;
+  object-fit: cover;
+ 
+}
+
+.logo {
+  width: 80px;
+  height: auto;
+
+  
+}
+
+.link-header {
+  font-weight: 600; /* espessura da font*/
+  font-size: 24px; /* tamanho da font*/
+  color: #e62a72; /* cor da font*/
+  cursor: pointer; /* mãozinha seletora*/
+text-decoration: none;
+}
+
+.link-header:hover {
+  color: #61065c;
+}
+.button-header {
+  background: salmon;
+  border-radius: 20.5px; /* arredondamento do botao*/
+  width: 120px; /* largura do botao*/
+  height: 40px; /*altura do botao*/
+  border: none; /* sem borda*/
+  font-weight: 600; /* tamanho da font do botao*/
+  font-size: 24px; /* altura da font do botao*/
+  color: aliceblue;
+  cursor: pointer;
+}
+
+.button-header:hover {
+  color: #61065c;
+}
+
+.content {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 40px;
+  padding: 20px;
+  min-height: 100vh;
+  align-content: center;
+  margin-bottom: 0;
+}
+
+.logo-2 {
+  max-width: 100%; /* A imagem nunca será maior que o espaço dela */
+  width: 350px;
+  height: auto;
+ 
+}
+
+section {
+  display: flex;
+ flex-direction: column;
+ align-items: center;
+  position: relative;
+  z-index: 0;
+  max-width: 550px;
+  width: 100%;
+  margin-bottom: 100px;
+
+}
+
+.content > section {
+  margin-bottom: 0;
+}
+
+section::before {
+  content: "";
+  position: absolute;
+  inset: -20px;
+  z-index: -1;
+  border-radius: 50%;
+  background: radial-gradient(
+    ellipse,
+    rgba(255, 255, 255, 0.85),
+    rgba(230, 42, 114, 0.16) 50%,
+    transparent 75%
+  );
+  filter: blur(15px);
+  pointer-events: none;
+}
+
+h2 {
+  font-family: "Dancing Script", cursive;
+  font-weight: 800;
+  color: rgb(95, 2, 33);
+  width: 100%;
+  font-size: 50px; /* tamanho da fonte*/
+  line-height: 1;
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+h3 {
+  font-weight: 300;
+  font-size: 24px;
+  line-height: 1.3;
+  width: 100%; /* delimita a largura do paragrafo*/
+  text-align: center;
+  margin-bottom: 25px;
+}
+
+
+
+.button-main {
+  background: salmon;
+  border-radius: 20.5px; /* arredondamento do botao*/
+  max-width: 300px; /* largura do botao*/
+  width: 100%; /*altura do botao*/
+ height: 45px;
+  border: none; /* sem borda*/
+  font-weight: 600; /* tamanho da font do botao*/
+  font-size: 18px; /* altura da font do botao*/
+  color: aliceblue;
+  cursor: pointer;
+  filter: drop-shadow(9px 4px 9px rgb(148, 80, 72)); /* sombra do botão*/
+}
+
+.button-main:hover {
+  color: #61065c;
+}
+
+
+
+.sobre {
+  display: flex; /* ativa o flebox*/
+  flex-direction: row; /*coloca imageme texto lado a lado*/
+  align-items: center;/* centraliza verticalmente os elementos*/
+  justify-content: center; /*centrliza horizontalmente o conjunto*/
+  gap: 40px; /* cria espaçamento entre imagem e texto*/
+  max-width: 1200px; /*limita a largura da seção*/
+  width: 100%; /*permite que ela ocupe o espaço disponivel*/
+  min-height: 100vh;
+  margin: 0 auto; /*centraliza horizontalmente sem empurrar para cima*/
+  padding: 80px 20px; /*cria afastamento interno e centraliza verticalmente*/
+  text-align: center;
+}
+
+.sobre-texto {
+  max-width: 650px;
+  width: 100%;
+  text-align: center;
+}
+
+
+.img-sobre {
+  width: 450px;
+  height: 280px;
+  flex: 0 0 180px;
+  object-fit: cover;
+  border-radius: 20px;
+}
+
+.foto-sobre {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin: 0;
+}
+
+.foto-sobre figcaption {
+  width: 100%;
+  margin: 10px auto 0;
+  text-align: center;
+  font-family: "Dancing Script", cursive;
+  font-size: 18px;
+  font-weight: 700;
+  color: rgb(95, 2, 33);
+}
+#sobre {
+  margin-top: 0;
+}
+
+.projetos {
+  display: flex; /* ativa o flebox*/
+  flex-direction: column;
+  align-items: center;/* centraliza verticalmente os elementos*/
+  justify-content: center; /*centrliza horizontalmente o conjunto*/
+  gap: 40px; /* cria espaçamento entre imagem e texto*/
+  max-width: 1200px; /*limita a largura da seção*/
+  width: 100%; /*permite que ela ocupe o espaço disponivel*/
+  min-height: 100vh;
+  margin: 0 auto; /*centraliza horizontalmente sem empurrar para cima*/
+  padding: 80px 20px; /*cria afastamento interno e centraliza verticalmente*/
+  text-align: center;
+}
+
+h4 {
+  display: block;
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  color: rgb(95, 2, 33);
+  font-family: "Dancing Script", cursive;
+  font-size: 42px;
+  text-align: center;
+  margin: 0;
+}
+
+.categoria {
+  width: 100%;
+  text-align: center;
+}
+
+.img-categoria {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  flex-wrap: wrap;
+  gap: 40px;
+  width: 100%;
+}
+
+.img-categoria figure {
+  width: 300px;
+  max-width: 100%;
+  text-align: center;
+}
+
+.img-projeto {
+  width: 300px;
+  max-width: 100%;
+  height: auto;
+  object-fit: cover;
+  border-radius: 20px;
+}
+
+.img-categoria figcaption {
+  margin-top: 10px;
+  text-align: center;
+}
+
+/*juste para tela de celular*/
+@media screen and (max-width: 768px) {
+  header {
+    margin-bottom: 30px;
+  }
+ 
+header a {
+  display: none;
+}
+
+#home {
+  display: flex;
+}
+
+header div {
+  flex-direction: column;
+  gap: 15px
+}
+
+h2 {
+  font-size: 38px;
+}
+
+h3 {
+  font-size: 20px;
+}
+
+.logo-2 {
+  width: 250px;
+}
+
+.sobre {
+  flex-direction: column;
+  min-height: auto;
+  padding: 60px 20px;
+}
+
+.foto-sobre,
+.img-sobre {
+  width: 100%;
+  max-width: 450px;
+}
+
+.img-sobre {
+  height: auto;
+}
+
+.projetos {
+  flex-direction: column;
+  min-height: auto;
+  padding: 60px 20px;
+}
+
+.img-categoria {
+  flex-direction: column;
+  align-items: center;
+  gap: 24px;
+}
+
+.img-categoria figure,
+.img-projeto {
+  width: 100%;
+  max-width: 450px;
+}
+
+}
+
