@@ -4,10 +4,39 @@
   box-sizing: border-box;
 }
 
+html {
+  scroll-behavior: smooth;
+}
+
 body {
   min-height: 100vh;
   margin:0;
   background-color: #fdd5dd;
+}
+
+.voltar-topo {
+  position: fixed;
+  right: 20px;
+  bottom: 20px;
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  background: #e62a72;
+  color: #fff;
+  font-size: 28px;
+  font-weight: bold;
+  text-decoration: none;
+  box-shadow: 0 4px 12px rgba(97, 6, 92, 0.35);
+  transition: transform 0.2s ease, background 0.2s ease;
+}
+
+.voltar-topo:hover {
+  background: #61065c;
+  transform: translateY(-3px);
 }
 
 header {
@@ -53,11 +82,11 @@ text-decoration: none;
 .button-header {
   background: salmon;
   border-radius: 20.5px; /* arredondamento do botao*/
-  width: 120px; /* largura do botao*/
+  width: 180px; /* largura do botao*/
   height: 40px; /*altura do botao*/
   border: none; /* sem borda*/
   font-weight: 600; /* tamanho da font do botao*/
-  font-size: 24px; /* altura da font do botao*/
+  font-size: 15px; /* altura da font do botao*/
   color: aliceblue;
   cursor: pointer;
 }
@@ -267,6 +296,45 @@ h4 {
   text-align: center;
 }
 
+.contato {
+  width: 100%;
+  max-width: 1100px;
+  margin: 140px auto 80px;
+ padding: 0 20px;
+}
+.contato h4 p {
+  margin-top: 100px;
+margin-bottom: 25px;
+}
+
+.contato-conteudo {
+    display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 30px;
+  margin: 30px auto 80px;
+  width: 100%;
+
+}
+
+  .contato-conteudo iframe {
+  display: block;
+  width: 100%;
+  max-width: 600px;
+  height: 300px;
+  margin: 0;
+}
+
+
+.button-main,
+.button-header {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  text-decoration: none;
+}
+
 /*juste para tela de celular*/
 @media screen and (max-width: 768px) {
   header {
@@ -297,6 +365,7 @@ h3 {
 .logo-2 {
   width: 250px;
 }
+
 
 .sobre {
   flex-direction: column;
@@ -332,5 +401,23 @@ h3 {
   max-width: 450px;
 }
 
+
+
+.contato-conteudo {
+   flex-direction: column;
+  align-items: center;
+  gap: 24px;
 }
+
+    .contato {
+    margin: 40px auto;
+  }
+
+.contato-conteudo iframe {
+  display: block;
+  width: 100%;
+  max-width: 600px;
+  margin:0 auto
+}
+  }
 
