@@ -1,118 +1,346 @@
 <!doctype html>
 <html lang="pt-br">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Aliny Balões</title>
-    <link rel="stylesheet" href="styles.css" />
-    <link rel="icon" href="img/Logo svg.svg" type="image/svg" />
-    <link
-      href=" https://fonts.cdnfonts.com/css/howell-rode "
-      rel="stylesheet"
-    />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400..700&display=swap"
-      rel="stylesheet"
-    />
-  </head>
-  <body id="top">
-    <header>
-      <div>
-        <img id="img-inicio" src="img/Logo svg.svg" alt="Logo Aliny Balões" class="logo" />
-        <a id="home" class="link-header" href="#inicio">HOME</a>
-        <a class="link-header" href="#sobre">SOBRE NÓS</a>
-        <a class="link-header" href="#projetos">NOSSOS PROJETOS</a>
-        <a class="link-header" href="#contato">CONTATO</a>
-        <a href="#contato" class="button-header">SOLICITAR ORÇAMENTO</a>
-      </div>
-    </header>
-    <img
-      src="././img/HAPPY.jpg"
-      alt="Guirlanda de balões amarelos"
-      class="img-inicio"
-    />
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Aliny Balões</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="icon" href="img/Logo svg.svg" type="image/svg" />
+  <link href=" https://fonts.cdnfonts.com/css/howell-rode " rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400..700&display=swap" rel="stylesheet" />
+</head>
+
+<body id="top">
+  <header>
     <div>
-      <main>
-        <div id="inicio" class="content">
-          <img
-            src="img/Logo svg.svg"
-            alt="Logo de Aliny Baloes"
-            class="logo-2"
-          />
-          <section>
-            <h2>A arte de encantar e dar forma aos seus melhores momentos.</h2>
-            <h3>
-              Soluções criativas em balões para festas íntimas, grandes
-              celebrações e ações corporativas."
-            </h3>
-            <a href="#contato" class="button-main">SOLICITAR ORÇAMENTO</a>
-          </section>
-        </div>
-        <section id="sobre" class="sobre">
-          <figure class="foto-sobre">
-            <img
-              src="./img/minicraft.jpg"
-              alt="Proprietária-Aline"
-              class="img-sobre"
-            />
-            <figcaption>Aline-Proprietária da Empresa Aliny Balões</figcaption>
-          </figure>
-          <div class="sobre-texto">
-            <h2>Onde cada balão conta uma história</h2>
-            <p>
-              Por trás da Aliny Balões existe o desejo de fazer os olhos
-              brilharem assim que os convidados entram na festa. Acreditamos que
-              a decoração é a alma de qualquer celebração, e os balões têm o
-              poder único de trazer alegria, leveza e encantamento para todas as
-              idades. Com mais de 15 anos de experiência no mercado e
-              especialização em Design de Balões, somos a única empresa da
-              região com a certificação internacional ABC Ouro — um selo de
-              excelência reconhecido mundialmente na arte com balões. Unimos
-              técnica apurada, inovação e olhar artístico para elevar o padrão
-              de cada montagem. De aniversários infantis a chás revelação,
-              formaturas, eventos corporativos e datas comemorativas, criamos
-              composições sob medida com muito carinho e perfeccionismo. Cada
-              projeto é pensado exclusivamente para combinar com o seu tema, o
-              seu espaço e o estilo da sua família, garantindo fotos lindas e
-              lembranças que ficam para sempre.
-            </p>
-          </div>
+      <img id="img-inicio" src="img/Logo svg.svg" alt="Logo Aliny Balões" class="logo" />
+      <a id="home" class="link-header" href="#inicio">HOME</a>
+      <a class="link-header" href="#sobre">SOBRE NÓS</a>
+      <div class="projetos-menu">
+        <a class="link-header" href="#projetos" id="link-projetos">NOSSOS PROJETOS</a>
+        <select id="seletor-projetos" hidden aria-label="Categorias de projetos">
+          <option value="">Selecione uma categoria</option>
+          <option value="aniversarios">Aniversários</option>
+          <option value="formaturas">Formaturas</option>
+          <option value="corporativos">Corporativos</option>
+          <option value="escultura">Esculturas de Balão</option>
+          <option value="gas-helio">Gás Hélio</option>
+        </select>
+      </div>
+      <a class="link-header" href="#contato">CONTATO</a>
+      <a href="#contato" class="button-header">SOLICITAR ORÇAMENTO</a>
+    </div>
+  </header>
+  <img src="././img/HAPPY.jpg" alt="Guirlanda de balões amarelos" class="img-inicio" />
+  <div>
+    <main>
+      <div id="inicio" class="content">
+        <img src="img/Logo svg.svg" alt="Logo de Aliny Baloes" class="logo-2" />
+        <section>
+          <h2>A arte de encantar e dar forma aos seus melhores momentos.</h2>
+          <h3>
+            Soluções criativas em balões para festas íntimas, grandes
+            celebrações e ações corporativas."
+          </h3>
+          <a href="#contato" class="button-main">SOLICITAR ORÇAMENTO</a>
         </section>
-        <section id="projetos" class="projetos">
-          <div class="categoria" id="aniversarios">
-            <h4>Celebrações & Temáticos</h4>
+      </div>
+      <section id="sobre" class="sobre">
+        <figure class="foto-sobre">
+          <img src="./img/esculturas/minicraft.jpg" alt="Proprietária-Aline" class="img-sobre" />
+          <figcaption>Aline-Proprietária da Empresa Aliny Balões</figcaption>
+        </figure>
+        <div class="sobre-texto">
+          <h2>Onde cada balão conta uma história</h2>
+          <p>
+            Por trás da Aliny Balões existe o desejo de fazer os olhos
+            brilharem assim que os convidados entram na festa. Acreditamos que
+            a decoração é a alma de qualquer celebração, e os balões têm o
+            poder único de trazer alegria, leveza e encantamento para todas as
+            idades. Com mais de 15 anos de experiência no mercado e
+            especialização em Design de Balões, somos a única empresa da
+            região com a certificação internacional ABC Ouro — um selo de
+            excelência reconhecido mundialmente na arte com balões. Unimos
+            técnica apurada, inovação e olhar artístico para elevar o padrão
+            de cada montagem. De aniversários infantis a chás revelação,
+            formaturas, eventos corporativos e datas comemorativas, criamos
+            composições sob medida com muito carinho e perfeccionismo. Cada
+            projeto é pensado exclusivamente para combinar com o seu tema, o
+            seu espaço e o estilo da sua família, garantindo fotos lindas e
+            lembranças que ficam para sempre.
+          </p>
+        </div>
+      </section>
+      <section id="projetos" class="projetos">
+        <div class="categoria" id="aniversarios">
+          <h4>Aniversários</h4>
+          <div class="img-categoria">
+            <figure>
+              <img src="./img/infantil/fut.jpeg" alt="tema-futebol" class="img-projeto" />
+              <figcaption>Guirlanda de Balões tema Futebol</figcaption>
+            </figure>
+
+            <figure>
+              <img src="./img/infantil/pokemon.jpeg" alt="festa-Pokemon" class="img-projeto" />
+              <figcaption>Guirlanda de Balões tema Pokemon</figcaption>
+            </figure>
+
+            <figure>
+              <img src="./img/infantil/sonic.jpeg" alt="baloes-Sonic" class="img-projeto" />
+              <figcaption>Guirlanda de Balões tema Sonic</figcaption>
+            </figure>
+
+            <figure>
+              <img src="./img/infantil/receptivo4circo.jpeg" alt="baloes-Circo" class="img-projeto" />
+              <figcaption>Guirlanda de Balões tema Circo</figcaption>
+            </figure>
+
+            <figure>
+              <img src="./img/infantil/cha fralda.jpeg" alt="baloes-Chá-Fralda" class="img-projeto" />
+              <figcaption>Guirlanda de Balões tema Chá de Fralda</figcaption>
+            </figure>
+
+            <figure>
+              <img src="./img/infantil/MUSICAL.jpeg" alt="baloes-Musical" class="img-projeto" />
+              <figcaption>Guirlanda de Balões tema Musical</figcaption>
+            </figure>
+
+            <figure>
+              <img src="./img/infantil/FA.jpeg" alt="baloes-fAZENDA" class="img-projeto" />
+              <figcaption>Guirlanda de Balões tema Fazendinha</figcaption>
+            </figure>
+
+            <figure>
+              <img src="./img/infantil/Stitch2.jpeg" alt="baloes-Stitch" class="img-projeto" />
+              <figcaption>Guirlanda de Balões tema Stitch</figcaption>
+            </figure>
+
+            <figure>
+              <img src="./img/infantil/Stittch.jpeg" alt="baloes-Stitch" class="img-projeto" />
+              <figcaption>Guirlanda de Balões tema Stitch</figcaption>
+            </figure>
+
+            <figure>
+              <img src="./img/infantil/jardim.jpeg" alt="baloe-jardins" class="img-projeto" />
+              <figcaption>Guirlanda de Balões tema Jardim</figcaption>
+            </figure>
+
+            <figure>
+              <img src="./img/infantil/minie.jpeg" alt="baloe-menina" class="img-projeto" />
+              <figcaption>Guirlanda de Balões Menina</figcaption>
+            </figure>
+
+            <figure>
+              <img src="./img/infantil/k-pop1.jpeg" alt="baloe-K-pop" class="img-projeto" />
+              <figcaption>Guirlanda de Balões tema K-Pop</figcaption>
+            </figure>
+
+            <figure>
+              <img src="./img/infantil/BOLOFOFO.jpeg" alt="baloe-bolofofo" class="img-projeto" />
+              <figcaption>Guirlanda de Balões tema Bolofofo</figcaption>
+            </figure>
+
+            <figure>
+              <img src="./img/infantil/VAND.jpeg" alt="baloe-vandinha" class="img-projeto" />
+              <figcaption>Guirlanda de Balões tema Vandinha</figcaption>
+            </figure>
+
+            <figure>
+              <img src="./img/infantil/sereia.jpeg" alt="baloes-sereia" class="img-projeto" />
+              <figcaption>Guirlanda de Balões tema Sereia</figcaption>
+            </figure>
+
+          </div>
+
+          <div class="categoria" id="formaturas">
+            <h4>Formaturas</h4>
             <div class="img-categoria">
               <figure>
-                <img
-                  src="./img/baloes.jpeg"
-                  alt="tema-futebol"
-                  class="img-projeto"
-                />
-                <figcaption>Balões tema Futebol</figcaption>
+                <img src="./img/formatura/preto e dourado.jpeg" alt="baloes-preto-dourado" class="img-projeto" />
+                <figcaption>Guirlanda Orgânica Formatura – Preto, Dourado e Bubble Personalizado</figcaption>
               </figure>
+
               <figure>
-                <img
-                  src="./img/baloes1.jpeg"
-                  alt="festa-azul/prata-15anos"
-                  class="img-projeto"
-                />
-                <figcaption>Festa balões azul e prata 15 anos</figcaption>
+                <img src="./img/formatura/douradoSalmaovinho.jpeg" alt="formatura-rose-vinho" class="img-projeto" />
+                <figcaption>Guirlanda Orgânica Formatura – Marsala, Rosé e Dourado Cromado</figcaption>
               </figure>
+
               <figure>
-                <img
-                  src="./img/baloes10.jpeg"
-                  alt="baloes-rosa-15anos"
-                  class="img-projeto"
-                />
-                <figcaption>Festa balões Rosa 15 anos</figcaption>
+                <img src="./img/formatura/formatura verdeDourado.jpeg" alt="baloes-verde-dourado" class="img-projeto" />
+                <figcaption>Guirlanda Orgânica Formatura – Preto, Dourado e Bubble Personalizado</figcaption>
               </figure>
+
+              <figure>
+                <img src="./img/formatura/vermelhoDourado.jpeg" alt="baloes-marsala-dourad0" class="img-projeto" />
+                <figcaption>Guirlanda Orgânica Formatura – Preto, Dourado e Bubble Personalizado</figcaption>
+              </figure>
+
+              <figure>
+                <img src="./img/formatura/formatura infa.jpeg" alt="baloes-marsala-dourad0" class="img-projeto" />
+                <figcaption>Cenário Formatura Infantil – Esculturas de Nuvens e Colunas Lápis de Cor (Azul e Vermelho)
+                </figcaption>
+              </figure>
+
             </div>
-          </div>
-        </section>
-        <section id="contato" class="contato">
-          <h4 class="contato-title">Vamos dar vida à sua festa?</h4>
-          <p>Conte-nos como podemos deixar seu momento ainda mais especial.</p>
-          <div class="contato-conteudo">
+
+            <div class="categoria" id="corporativos">
+              <h4>Corporativos</h4>
+              <div class="img-categoria">
+                <figure>
+                  <img src="./img/corporativos/2azul prata trans.jpeg" alt="baloes-evento" class="img-projeto" />
+                  <figcaption>Guirlanda Orgânica Evento Corporativo – Em Tons de Azul Profundo e Acabamento Metalizado</figcaption>
+                </figure>
+                <figure>
+                  <img src="./img/corporativos/6mAzulbranco.jpeg" alt="baloes-azul-branco" class="img-projeto" />
+                  <figcaption>Arco Clássico Evento Corporativo – Em Nuances de Azul e Contraste Neutro</figcaption>
+                </figure>
+                <figure>
+                  <img src="./img/corporativos/6mazul dourado.jpeg" alt="baloes-corporativo" class="img-projeto" />
+                  <figcaption>Arco Clássico Evento Corporativo – Em Tons de Azul e Toques Dourados</figcaption>
+                </figure>
+                <figure>
+                  <img src="./img/corporativos/bancoDourado.jpeg" alt="baloes-branco-dourado" class="img-projeto" />
+                  <figcaption>Guirlanda Orgânica Evento Corporativo – Em Tons Neutros e Acabamento Dourado</figcaption>
+                </figure>
+
+<figure>
+                  <img src="./img/corporativos/corporativ.jpeg"  alt="baloes-tons-azul" class="img-projeto" />
+                  <figcaption>Coluna Estruturada Evento Corporativo – Em Tons de Azul e Toques Metalizados</figcaption>
+                </figure>
+
+                <figure>
+                  <img src="./img/corporativos/jeansazul prata1.jpeg" alt="baloes-azul-prata" class="img-projeto" />
+                  <figcaption>Guirlanda Orgânica Evento Corporativo – Em Painel Ripado, Nuances de Azul e Prata</figcaption>
+                </figure>
+
+<figure>
+                  <img src="./img/corporativos/loja azulprata.jpeg" alt="baloes-tons-azuis" class="img-projeto" />
+                  <figcaption>Coluna Orgânica Evento Corporativo – Em Degradê de Azuis e Detalhes Metalizados</figcaption>
+                </figure>
+
+<figure>
+                  <img src="./img/corporativos/salmaorose.jpeg" alt="baloes-tons-rosa" class="img-projeto" />
+                  <figcaption>Guirlanda Orgânica Evento Corporativo – Em Tons Rosados e Acabamento Sofisticado</figcaption>
+                </figure>
+
+<figure>
+                  <img src="./img/corporativos/verdesalmao.jpeg" alt="baloes-verde-salmao" class="img-projeto" />
+                  <figcaption>Guirlanda Orgânica Evento Corporativo – Em Tons Terrosos, Verdes e Toques Suaves</figcaption>
+                </figure>
+
+                <figure>
+                  <img src="./img/corporativos/mc.jpeg" alt="baloes-mc" class="img-projeto" />
+                  <figcaption>Colunas Estruturadas de Entrada – Evento Corporativo em Paleta Vibrante</figcaption>
+                </figure>
+
+              </div>
+              <div class="categoria" id="escultura">
+                <h4>Esculturas</h4>
+                <div class="img-categoria">
+
+                  <figure>
+                    <img src="./img/esculturas/minicraft.jpg" alt="baloes-jogo" class="img-projeto" />
+                    <figcaption>Escultura Temática em Balões – Estilo Blocos Pixelados</figcaption>
+                  </figure>
+
+                  <figure>
+                    <img src="./img/esculturas/arvore-multicores.jpeg" alt="baloes-multicolor" class="img-projeto" />
+                    <figcaption>Guirlanda Orgânica – Paleta Arco-Íris Pastel e Vibrante</figcaption>
+                  </figure>
+
+                  <figure>
+                    <img src="./img/esculturas/aspiral.jpeg" alt="baloes-aspiral" class="img-projeto" />
+                    <figcaption>Guirlanda Orgânica Aérea em Espiral </figcaption>
+                  </figure>
+
+                  <figure>
+                    <img src="./img/esculturas/carrossel.jpeg" alt="baloes-carrossel" class="img-projeto" />
+                    <figcaption>Pórtico Temático Carrossel – Fachada em Balões com Esculturas de Cavalinhos</figcaption>
+                  </figure>
+
+                  <figure>
+                    <img src="./img/esculturas/casaPeppa.jpeg" alt="baloes-casa" class="img-projeto" />
+                    <figcaption>Pórtico Temático Casinha e Flores – Esculturas em Balões</figcaption>
+                  </figure>
+
+                  <figure>
+                    <img src="./img/esculturas/cavalo.jpeg" alt="baloes-cavalo" class="img-projeto" />
+                    <figcaption>Escultura de Cavalinho Carrossel – Branco, Rosa e Amarelo</figcaption>
+                  </figure>
+
+                  <figure>
+                    <img src="./img/esculturas/cxpalhaço.jpeg" alt="baloes-palahaco-cx" class="img-projeto" />
+                    <figcaption>Escultura de Palhaço na Caixa de Presente – Tema Circo</figcaption>
+                  </figure>
+
+                  <figure>
+                    <img src="./img/esculturas/minion.jpeg" alt="baloes-personagem" class="img-projeto" />
+                    <figcaption>Escultura em Balões – Personagem Amarelo com Macacão Azul</figcaption>
+                  </figure>
+
+                  <figure>
+                    <img src="./img/esculturas/escul.jpeg" alt="baloes-tenda-circo" class="img-projeto" />
+                    <figcaption>Pórtico Temático Tenda de Circo</figcaption>
+                  </figure>
+
+                  <figure>
+                    <img src="./img/esculturas/esculta2.jpeg" alt="baloes-orelha" class="img-projeto" />
+                    <figcaption>Guirlanda Orgânica Temática Orelhas e Laço</figcaption>
+                  </figure>
+
+                  <figure>
+                    <img src="./img/esculturas/escultura0.jpeg" alt="baloes-caozinho" class="img-projeto" />
+                    <figcaption>Esculturas Temáticas Torre e Cãozinho Bombeiro – Com Guirlanda Orgânica</figcaption>
+                  </figure>
+
+                  <figure>
+                    <img src="./img/esculturas/trans.jpeg" alt="baloes-robo-transf" class="img-projeto" />
+                    <figcaption>Escultura de Robô Amarelo e Preto – Com Guirlanda Orgânica e Engrenagens</figcaption>
+                  </figure>
+
+                  <figure>
+                    <img src="./img/esculturas/transf.jpeg" alt="baloes-robo-transfo" class="img-projeto" />
+                    <figcaption>Escultura Robô – Vermelho, Azul Royal e Preto</figcaption>
+                  </figure>
+
+                  <figure>
+                    <img src="./img/esculturas/transfo.jpeg" alt="baloes-robo-transfo" class="img-projeto" />
+                    <figcaption>Escultura Robô – Amarelo e Preto</figcaption>
+                  </figure>
+
+                  <figure>
+                    <img src="./img/esculturas/escu.jpeg" alt="baloes-palahaco-acrobata" class="img-projeto" />
+                    <figcaption>Escultura Aérea de Palhaço Acrobatas – Tema Circo</figcaption>
+                  </figure>
+
+                </div>
+              </div>
+
+              <div class="categoria" id="gas-helio">
+                <h4>Gás Hélio</h4>
+                <div class="img-categoria">
+                  <figure>
+                    <img src="./img/gas/baloes de gás hélio.jpeg" alt="baloes-gas" class="img-projeto" />
+                    <figcaption>Arranjo de Gás Hélio Futebol – Balão Metalizado e Látex em Tom Azul</figcaption>
+                  </figure>
+                  <figure>
+                    <img src="./img/gas/gas helio.jpeg" alt="baloes-gas-futebol" class="img-projeto" />
+                    <figcaption>Arranjos de Gás Hélio Futebol – Composição em Nuances de Azul</figcaption>
+                  </figure>
+                  <figure>
+                    <img src="./img/gas/helio0.jpeg" alt="baloes" class="img-projeto" />
+                    <figcaption>Balões com Gás Hélio – Buquês Brancos de Chão</figcaption>
+                  </figure>
+                 
+                </div>
+              </div>
+
+      </section>
+      <section id="contato" class="contato">
+        <h4 class="contato-title">Vamos dar vida à sua festa?</h4>
+        <p>Conte-nos como podemos deixar seu momento ainda mais especial.</p>
+        <div class="contato-conteudo">
           <div class="contato-dados">
             <h3>Dados de contato</h3>
             <p>
@@ -123,25 +351,25 @@
             </p>
             <p>
               <strong>Instagram:</strong>
-              <a
-                href="https://www.instagram.com/alinybaloes_alineweber_cmq/"
-                target="_blank"
-              >
+              <a href="https://www.instagram.com/alinybaloes_alineweber_cmq/" target="_blank">
                 @alinybaloes_alineweber_cmq
               </a>
             </p>
             <p>
-              <strong>Endereço:</strong> Rua Adolfo Silva Azambuja, 73, Bairro:
-              São José — Camaquã/RS
+              <strong>Endereço:</strong> Rua Adolfo Silva Azambuja, 73,
+              Bairro: São José — Camaquã/RS
             </p>
-            </div>
-            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3425.152758693814!2d-51.80156259999999!3d-30.854397899999995!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x951a77698004ea69%3A0xbfae7512cb40ec82!2sAliny%20Bal%C3%B5es!5e0!3m2!1spt-BR!2sbr!4v1797358623145!5m2!1spt-BR!2sbr" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"
-              title="Localização da Aliny Balões"></iframe>
-            
           </div>
-        </section>
-      </main>
-    </div>
-    <a href="#top" class="voltar-topo" aria-label="Voltar ao topo">↑</a>
-  </body>
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3425.152758693814!2d-51.80156259999999!3d-30.854397899999995!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x951a77698004ea69%3A0xbfae7512cb40ec82!2sAliny%20Bal%C3%B5es!5e0!3m2!1spt-BR!2sbr!4v1797358623145!5m2!1spt-BR!2sbr"
+            width="600" height="450" style="border: 0" allowfullscreen="" loading="lazy"
+            referrerpolicy="strict-origin-when-cross-origin" title="Localização da Aliny Balões"></iframe>
+        </div>
+      </section>
+    </main>
+  </div>
+  <a href="#top" class="voltar-topo" aria-label="Voltar ao topo">↑</a>
+  <script src="script.js"></script>
+</body>
+
 </html>

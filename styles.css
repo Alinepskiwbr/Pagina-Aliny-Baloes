@@ -53,6 +53,12 @@ header div {
   flex-wrap: wrap;
 }
 
+.projetos-menu {
+  display: flex;
+flex-direction: column;
+align-items: center;
+gap:8px;
+}
 .img-inicio{
   display: block;
   width: 100%;
@@ -251,6 +257,10 @@ h3 {
   text-align: center;
 }
 
+#formaturas, #corporativos, #escultura, #gas-helio{
+  margin-top: 150px;
+}
+
 h4 {
   display: block;
   position: relative;
@@ -420,4 +430,34 @@ h3 {
   margin:0 auto
 }
   }
+
+.projetos-menu{
+ 
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+}
+
+#seletor-projetos{
+  position: absolute;
+  top: calc(100% + 8px);
+  left: 50%;
+  transform: translate(-50%);
+  z-index: 1001;
+
+  min-width: 220px;
+  padding: 10px;
+  border: 2px solid #e62a72;
+  border-radius: 10px;
+   background-color: #fdd5dd;
+  color: #61065c;
+  box-shadow: 0 4px 12px rgba(97, 6, 92, 0.35);
+  border-radius: 18px;
+}
+
+.option-seletor{
+  border-radius: 20px;
+}
 
